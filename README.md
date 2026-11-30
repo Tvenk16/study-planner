@@ -85,4 +85,4 @@ python3 -m unittest discover tests -v
 - [Diagram Source File](docs/diagram-source-file.vsdx)
 
 ## Demo
-[Video walkthrough](PASTE-YOUR-VIDEO-LINK-HERE)
+[Video walkthrough](https://www.youtube.com/watch?v=4DQB75gd9D8)
